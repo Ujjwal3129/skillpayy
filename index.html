@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SkillPay - Turn Your Skills Into Income | India's #1 Freelancing Platform</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.gstatic.com">
+</head>
+<body>
+    <!-- Splash Screen -->
+    <div id="splash-screen" class="splash-screen active">
+        <div class="splash-content">
+            <div class="namaste-text">👋 Namaste</div>
+            <div class="welcome-text">Welcome to SkillPay</div>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <span class="logo-text">SkillPay</span>
+            </div>
+            <div class="nav-links">
+                <a href="#home" class="nav-link">Home</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#get-started" class="nav-link btn-get-started">Get Started</a>
+            </div>
+            <div class="nav-mobile-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Website Content -->
+    <div id="main-content" class="main-content hidden">
+        <!-- Hero Section -->
+        <section id="home" class="hero-section">
+            <div class="container">
+                <div class="hero-grid">
+                    <div class="hero-content">
+                        <h1 class="hero-title">Turn Your Skills Into Income</h1>
+                        <p class="hero-subtitle">India's first platform helping you monetize what you love. Connect with clients nationwide and earn from your talents.</p>
+                        <div class="hero-cta">
+                            <button class="btn btn-primary" id="start-freelancing">Start Freelancing</button>
+                            <button class="btn btn-secondary" id="sell-skills">Sell Your Skills</button>
+                        </div>
+                        <div class="hero-stats">
+                            <div class="stat-item">
+                                <span class="stat-value">10,000+</span>
+                                <span class="stat-label">Active Users</span>
+                            </div>
+                            <div class="stat-item">
+                                <span class="stat-value">₹1Cr+</span>
+                                <span class="stat-label">Total Earnings</span>
+                            </div>
+                            <div class="stat-item">
+                                <span class="stat-value">500+</span>
+                                <span class="stat-label">Skills Listed</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="hero-visual">
+                        <div class="hero-illustration">
+                            <div class="floating-card card-1">💻 Web Dev</div>
+                            <div class="floating-card card-2">🎨 Design</div>
+                            <div class="floating-card card-3">✍️ Writing</div>
+                            <div class="floating-card card-4">📈 Marketing</div>
+                            <div class="central-glow"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Categories Section -->
+        <section class="categories-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Popular Categories</h2>
+                    <p class="section-subtitle">Discover opportunities in trending skill categories</p>
+                </div>
+                <div class="categories-grid" id="categories-grid">
+                    <!-- Categories will be populated by JavaScript -->
+                </div>
+            </div>
+        </section>
+
+        <!-- How It Works Section -->
+        <section class="how-it-works-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">How It Works</h2>
+                    <p class="section-subtitle">Start earning in just 3 simple steps</p>
+                </div>
+                <div class="steps-grid">
+                    <div class="step-item">
+                        <div class="step-icon">👤</div>
+                        <div class="step-number">01</div>
+                        <h3 class="step-title">Sign Up</h3>
+                        <p class="step-description">Create your profile and tell us about your skills and expertise</p>
+                    </div>
+                    <div class="step-connector"></div>
+                    <div class="step-item">
+                        <div class="step-icon">⭐</div>
+                        <div class="step-number">02</div>
+                        <h3 class="step-title">Add Your Skill</h3>
+                        <p class="step-description">List your services with pricing and showcase your portfolio</p>
+                    </div>
+                    <div class="step-connector"></div>
+                    <div class="step-item">
+                        <div class="step-icon">💰</div>
+                        <div class="step-number">03</div>
+                        <h3 class="step-title">Start Earning</h3>
+                        <p class="step-description">Get connected with clients and start earning from your skills</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonials Section -->
+        <section class="testimonials-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Success Stories</h2>
+                    <p class="section-subtitle">Real people, real earnings, real success</p>
+                </div>
+                <div class="testimonials-slider">
+                    <div class="testimonials-track" id="testimonials-track">
+                        <!-- Testimonials will be populated by JavaScript -->
+                    </div>
+                    <div class="slider-controls">
+                        <button class="slider-btn prev" id="prev-testimonial">‹</button>
+                        <button class="slider-btn next" id="next-testimonial">›</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Final CTA Section -->
+        <section class="final-cta-section">
+            <div class="container">
+                <div class="cta-content">
+                    <h2 class="cta-title">Your Skills Deserve to Pay You</h2>
+                    <p class="cta-subtitle">Join thousands of Indians who are already earning from their talents</p>
+                    <button class="btn btn-primary btn-large" id="join-now">Join Now →</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <div class="container">
+                <div class="footer-content">
+                    <div class="footer-brand">
+                        <div class="footer-logo">SkillPay</div>
+                        <p class="footer-tagline">Empowering India's next generation of freelancers</p>
+                    </div>
+                    <div class="footer-links">
+                        <a href="#about">About</a>
+                        <a href="#privacy">Privacy</a>
+                        <a href="#terms">Terms</a>
+                        <a href="#contact">Contact</a>
+                    </div>
+                </div>
+                <div class="footer-bottom">
+                    <p>&copy; 2025 SkillPay. All rights reserved.</p>
+                </div>
+            </div>
+        </footer>
+    </div>
+
+    <!-- Onboarding Flow -->
+    <div id="onboarding-flow" class="onboarding-flow hidden">
+        <!-- Step 1: Welcome & Choice -->
+        <div class="onboarding-step active" id="step-1">
+            <div class="container">
+                <div class="step-content">
+                    <div class="step-header">
+                        <h2 class="step-title">Welcome to SkillPay! 🎉</h2>
+                        <p class="step-subtitle">Let's get you started on your earning journey</p>
+                    </div>
+                    <div class="choice-cards">
+                        <div class="choice-card" data-choice="freelance">
+                            <div class="choice-icon">💼</div>
+                            <h3>I want to Freelance</h3>
+                            <p>Offer your services and work with clients on projects</p>
+                        </div>
+                        <div class="choice-card" data-choice="sell">
+                            <div class="choice-icon">🛒</div>
+                            <h3>I want to Sell My Skills</h3>
+                            <p>Create packaged services and let customers buy them</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Step 2: Skill Input -->
+        <div class="onboarding-step" id="step-2">
+            <div class="container">
+                <div class="step-content">
+                    <div class="step-header">
+                        <h2 class="step-title">What's your superpower? ⚡</h2>
+                        <p class="step-subtitle">Tell us about your main skill or expertise</p>
+                    </div>
+                    <div class="skill-input-section">
+                        <div class="form-group">
+                            <input type="text" id="skill-input" class="form-control" placeholder="Enter your skill (e.g., Graphic Design, Content Writing)">
+                        </div>
+                        <div class="popular-skills">
+                            <p class="skills-label">Popular skills:</p>
+                            <div class="skills-grid" id="popular-skills">
+                                <!-- Popular skills will be populated by JavaScript -->
+                            </div>
+                        </div>
+                        <button class="btn btn-primary" id="continue-step-2">Continue →</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Step 3: User Category -->
+        <div class="onboarding-step" id="step-3">
+            <div class="container">
+                <div class="step-content">
+                    <div class="step-header">
+                        <h2 class="step-title">Tell us about yourself 👤</h2>
+                        <p class="step-subtitle">This helps us personalize your experience</p>
+                    </div>
+                    <div class="user-types-grid" id="user-types-grid">
+                        <!-- User types will be populated by JavaScript -->
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Step 4: Registration Form -->
+        <div class="onboarding-step" id="step-4">
+            <div class="container">
+                <div class="step-content">
+                    <div class="step-header">
+                        <h2 class="step-title">Almost there! 🎯</h2>
+                        <p class="step-subtitle">Just a few details to complete your profile</p>
+                    </div>
+                    <form class="registration-form" id="registration-form">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label class="form-label">Full Name</label>
+                                <input type="text" id="full-name" class="form-control" placeholder="Enter your full name" required>
+                            </div>
+                            <div class="form-group">
+                                <label class="form-label">Email</label>
+                                <input type="email" id="email" class="form-control" placeholder="Enter your email" required>
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label class="form-label">Phone Number</label>
+                                <input type="tel" id="phone" class="form-control" placeholder="Enter your phone number" required>
+                            </div>
+                            <div class="form-group">
+                                <label class="form-label">City</label>
+                                <input type="text" id="city" class="form-control" placeholder="Enter your city" required>
+                            </div>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-full-width">Create Account →</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+
+        <!-- Step 5: Success Screen -->
+        <div class="onboarding-step" id="step-5">
+            <div class="container">
+                <div class="step-content">
+                    <div class="success-animation">
+                        <div class="success-icon">🎉</div>
+                        <h2 class="success-title">Welcome to SkillPay!</h2>
+                        <p class="success-subtitle">Your account has been created successfully. Your earning journey starts now!</p>
+                        <div class="success-stats">
+                            <div class="success-stat">
+                                <span class="stat-icon">👥</span>
+                                <span class="stat-text">Join 10,000+ freelancers</span>
+                            </div>
+                            <div class="success-stat">
+                                <span class="stat-icon">💰</span>
+                                <span class="stat-text">Start earning today</span>
+                            </div>
+                        </div>
+                        <button class="btn btn-primary" id="go-to-dashboard">Go to Dashboard →</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Step 6: Dashboard Placeholder -->
+        <div class="onboarding-step" id="step-6">
+            <div class="container">
+                <div class="dashboard-placeholder">
+                    <div class="dashboard-header">
+                        <h2>Your Dashboard</h2>
+                        <p>Welcome back! Here's your personalized workspace.</p>
+                    </div>
+                    <div class="dashboard-grid">
+                        <div class="dashboard-card">
+                            <h3>📊 Profile</h3>
+                            <p>Complete your profile to attract more clients</p>
+                            <div class="progress-bar">
+                                <div class="progress-fill" style="width: 60%"></div>
+                            </div>
+                            <span class="progress-text">60% Complete</span>
+                        </div>
+                        <div class="dashboard-card">
+                            <h3>⭐ Skills</h3>
+                            <p>Add more skills to increase your earning potential</p>
+                            <span class="card-badge">1 Skill Added</span>
+                        </div>
+                        <div class="dashboard-card">
+                            <h3>💰 Earnings</h3>
+                            <p>Track your income and completed projects</p>
+                            <span class="card-value">₹0</span>
+                        </div>
+                        <div class="dashboard-card">
+                            <h3>💬 Messages</h3>
+                            <p>Connect with potential clients</p>
+                            <span class="card-badge">No messages yet</span>
+                        </div>
+                    </div>
+                    <div class="coming-soon-overlay">
+                        <div class="coming-soon-content">
+                            <h3>🚀 Coming Soon!</h3>
+                            <p>Full dashboard functionality is being developed. Stay tuned for the complete SkillPay experience!</p>
+                            <button class="btn btn-secondary" id="back-to-home">← Back to Home</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Progress Bar -->
+        <div class="progress-container">
+            <div class="progress-bar-bg">
+                <div class="progress-bar-fill" id="progress-bar"></div>
+            </div>
+            <span class="progress-text" id="progress-text">Step 1 of 6</span>
+        </div>
+
+        <!-- Back Button -->
+        <button class="back-btn" id="back-btn">← Back</button>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
